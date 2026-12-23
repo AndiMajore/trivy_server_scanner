@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Daily Trivy Host OS CVE Scanner
+
+[Timer]
+OnCalendar=*-*-* 06:00:00
+RandomizedDelaySec=10m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

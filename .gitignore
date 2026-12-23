@@ -1,0 +1,27 @@
+# Secrets & local configuration (NEVER commit real SMTP credentials)
+config.env
+*.env
+!config.env.example
+*.env.bak
+
+# Generated reports & state files
+reports/
+*.html
+last_scan.json
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
